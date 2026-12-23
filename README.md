@@ -1,0 +1,39 @@
+# Avero downloads
+
+Avero turns your Android phone into a control deck for your Windows PC: buttons for OBS, Spotify, macros, media keys and more.
+
+Website: https://avero-ebq.pages.dev
+
+## Beta 0.0.1
+
+This is a **test version**. It will stop working when Avero launches on Google Play (and on 1 July 2027 at the latest).
+
+You need both apps: the phone app to press buttons, the PC app to carry them out.
+
+| File | For |
+|---|---|
+| `Avero-Android-0.0.1-beta.apk` | Android 8 or newer |
+| `Avero-Windows-0.0.1-x64.zip` | Windows 10 (2004 or newer) or 11, 64-bit |
+
+Get them from the [latest release](https://github.com/avero-app/avero-downloads/releases/latest).
+
+### Install on Android
+1. Download the APK on your phone and open it.
+2. Allow "Install unknown apps" for your browser when Android asks.
+3. When the Google Play version comes out: back up your buttons (Settings), uninstall this beta, then install from Play.
+
+### Install on Windows
+1. Download the zip, right-click it, choose **Extract All**.
+2. Open the `Avero` folder and run `Avero.Agent.exe`.
+3. Windows may say "Windows protected your PC" because the beta is not code-signed yet. Click **More info**, then **Run anyway**.
+4. Allow Avero on **private networks** when Windows asks.
+
+### Check your download
+Compare the file's SHA-256 with `SHA256SUMS.txt` in the release.
+- Windows: `certutil -hashfile Avero-Windows-0.0.1-x64.zip SHA256`
+- macOS/Linux: `sha256sum <file>`
+
+## Privacy
+https://avero-ebq.pages.dev/privacy
+
+Source code is private. This repository only holds the downloads.
