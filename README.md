@@ -13,7 +13,7 @@ You need both apps: the phone app to press buttons, the PC app to carry them out
 | File | For |
 |---|---|
 | `Avero-Android-0.0.1-beta.apk` | Android 8 or newer |
-| `Avero-Windows-0.0.1-x64.zip` | Windows 10 (2004 or newer) or 11, 64-bit |
+| `Avero-Setup-0.0.1.exe` | Windows 10 (2004 or newer) or 11, 64-bit |
 
 Get them from the [latest release](https://github.com/avero-app/avero-downloads/releases/latest).
 
@@ -23,14 +23,16 @@ Get them from the [latest release](https://github.com/avero-app/avero-downloads/
 3. When the Google Play version comes out: back up your buttons (Settings), uninstall this beta, then install from Play.
 
 ### Install on Windows
-1. Download the zip, right-click it, choose **Extract All**.
-2. Open the `Avero` folder and run `Avero.Agent.exe`.
-3. Windows may say "Windows protected your PC" because the beta is not code-signed yet. Click **More info**, then **Run anyway**.
+1. Download `Avero-Setup-0.0.1.exe` and double-click it. No admin password needed.
+2. Windows may say "Windows protected your PC" because the beta is not code-signed yet. Click **More info**, then **Run anyway**.
+3. Follow the setup, then open Avero from the Start menu.
 4. Allow Avero on **private networks** when Windows asks.
+
+To uninstall: Settings > Apps > Avero > Uninstall.
 
 ### Check your download
 Compare the file's SHA-256 with `SHA256SUMS.txt` in the release.
-- Windows: `certutil -hashfile Avero-Windows-0.0.1-x64.zip SHA256`
+- Windows: `certutil -hashfile Avero-Setup-0.0.1.exe SHA256`
 - macOS/Linux: `sha256sum <file>`
 
 ## Privacy
