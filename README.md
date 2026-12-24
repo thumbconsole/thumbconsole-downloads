@@ -4,7 +4,7 @@ ThumbConsole was called Avero before 24 December 2026.
 
 ThumbConsole turns your Android phone into a control deck for your Windows PC: buttons for OBS, Spotify, macros, media keys and more.
 
-Website: https://avero-ebq.pages.dev
+Website: https://thumbconsole.pages.dev
 
 ## Beta 0.0.1
 
@@ -38,6 +38,6 @@ Compare the file's SHA-256 with `SHA256SUMS.txt` in the release.
 - macOS/Linux: `sha256sum <file>`
 
 ## Privacy
-https://avero-ebq.pages.dev/privacy
+https://thumbconsole.pages.dev/privacy
 
 Source code is private. This repository only holds the downloads.
